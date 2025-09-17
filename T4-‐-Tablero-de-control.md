@@ -45,7 +45,13 @@ LIMIT 5000;
 
 ## 3. Tablero en funcionamiento
 
-[Enlace al video del tablero funcionando](url)
+[Enlace al video del tablero funcionando](https://uniandes-my.sharepoint.com/:v:/g/personal/js_calderonb12_uniandes_edu_co/ESypDD3udQVHpOC6ogNuqJcBj-2YVkOFPwS-OyPt69wmuA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=uUEk2f)
+
+[Enlace al tablero](https://lookerstudio.google.com/reporting/57a317b5-9883-4231-87a3-a19ad1c51d50)
+
+### Ejemplo de tablero en funcionamiento
+
+<img width="999" height="686" alt="image" src="https://github.com/user-attachments/assets/2ee8da97-3fa6-432b-9330-d8b801ab262c" />
 
 ## 4. Análisis de Caso de Uso
 
